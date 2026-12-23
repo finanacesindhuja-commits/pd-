@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { FaCamera, FaCheckCircle, FaSpinner, FaArrowLeft, FaSyncAlt, FaVideo, FaRedo } from 'react-icons/fa';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API = import.meta.env.VITE_API_URL || 'https://ojhxryeefkzhgwxwgsxj.supabase.co/functions/v1/pd-api';
 
 export default function Dashboard() {
   const [centers, setCenters] = useState([]);
